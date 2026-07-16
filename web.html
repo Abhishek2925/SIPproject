@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Web Solutions | Creative Agency Portfolio</title>
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Apex<span>Pro</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Crafting Next-Gen <br><span class="highlight">Digital Experiences</span></h1>
+            <p>We are a high-end digital agency focused on building lightning-fast websites, modern user interfaces, and custom web applications that scale.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View Our Work</a>
+                <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <h2 class="section-title">What We Do</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Web Development</h3>
+                <p>Developing robust, clean-coded, responsive front-ends and back-ends customized to your precise requirements.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>UI/UX Design</h3>
+                <p>Creating highly intuitive user flows and visually stunning interfaces designed to convert visitors into customers.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>SEO Optimization</h3>
+                <p>Optimizing web pages for maximum performance, loading speeds, and high search engine visibility ranking.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img bg-one"></div>
+                <div class="project-info">
+                    <h4>Nova Dashboard</h4>
+                    <p>SaaS administration analytics platform.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img bg-two"></div>
+                <div class="project-info">
+                    <h4>Aero Commerce</h4>
+                    <p>High-speed headless e-commerce store.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img bg-three"></div>
+                <div class="project-info">
+                    <h4>Vortex App</h4>
+                    <p>Modern task and team management tool.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Start A Conversation</h2>
+        <div class="contact-container">
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" required placeholder="Tell us about your project..."></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Apex Web Solutions. All rights reserved for academic display.</p>
+    </footer>
+
+    <script src="web.js"></script>
+</body>
+</html>
